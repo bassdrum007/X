@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-28T09:29:54+08:00",
+  "updated": "2026-12-02T23:09:55+08:00",
   "generator": {
     "mode": "github-auto-discovery",
     "searched": 99,
@@ -17,8 +17,8 @@
       "recommended": true,
       "enabled": true,
       "discovered": false,
-      "verified_at": "2026-11-28",
-      "updated": "2026-11-28"
+      "verified_at": "2026-12-02",
+      "updated": "2026-12-02"
     },
     {
       "id": "zz",
@@ -29,8 +29,8 @@
       "recommended": false,
       "enabled": true,
       "discovered": false,
-      "verified_at": "2026-11-28",
-      "updated": "2026-11-28"
+      "verified_at": "2026-12-02",
+      "updated": "2026-12-02"
     }
   ]
 }
