@@ -1,0 +1,5 @@
+# Z01 优先规则（放在规则最前面）
+# IG/FB 的 CDN 主机名如 instagram.fhkg3-1.fna.fbcdn.net 解析到 219.76.57.x（HK HGC 宽带段 219.76.0.0/17）
+# 会被 Netflix (IP-CIDR) 规则集先命中→送进 Netflix 组绕新加坡；这里提前按域名分流到 Lifestyle
+DOMAIN-KEYWORD,instagram
+DOMAIN-KEYWORD,fbcdn
