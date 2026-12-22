@@ -120,6 +120,18 @@ def stable_presets():
             "verified_at": today,
             "updated": today,
         },
+        {
+            "id": "z01",
+            "name": "Z01.ini 分层版",
+            "description": "分层方案 · 全局 / 机场 / 地域 / 专项服务，主控组负责汇总选择。",
+            "source_url": "https://raw.githubusercontent.com/bassdrum007/X/refs/heads/master/Z01.ini",
+            "source_repo": "bassdrum007/X",
+            "recommended": False,
+            "enabled": True,
+            "discovered": False,
+            "verified_at": today,
+            "updated": today,
+        },
     ]
 
 
