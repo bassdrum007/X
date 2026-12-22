@@ -1,0 +1,24 @@
+# Z01 路由器 OpenClash 自定义规则（/etc/openclash/custom/openclash_custom_rules.list 的镜像）
+# 顶部 12 条 AND 规则：命中这些域名的 UDP(QUIC) 直接 REJECT，逼客户端回落 TCP（IG/FB/X 先加，后补 YouTube / WhatsApp / iCloud）
+# subconverter 的 Z01.ini 表达不了 AND 逻辑规则，这份文件只做存档/对照；
+# Mac Clash Verge 与 Stash 的 Z01-Nexitally.yaml 已把这 12 条 AND 规则手动插在 rules: 顶部。
+rules:
+- AND,((DOMAIN-KEYWORD,youtube),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,googlevideo),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,ytimg),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,ggpht),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,whatsapp),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,icloud),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-SUFFIX,x.com),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,twitter),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,twimg),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,facebook),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,fbcdn),(NETWORK,UDP)),REJECT
+- AND,((DOMAIN-KEYWORD,instagram),(NETWORK,UDP)),REJECT
+- IP-CIDR,100.64.0.0/10,DIRECT
+- IP-CIDR,43.160.229.254/32,DIRECT
+- DOMAIN-SUFFIX,afomining.com,🇭🇰 香港节点
+- DOMAIN-SUFFIX,007e.icu,🇭🇰 香港节点
+- DOMAIN-SUFFIX,tailscale.com,DIRECT
+- IP-CIDR,155.254.102.214,DIRECT
+- IP-CIDR,212.87.192.22,DIRECT
