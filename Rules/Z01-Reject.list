@@ -1,3 +1,5 @@
 # Z01 拦截规则（放在规则最前面）
 # Meta 网络探测死域名（DNS 无 A 记录）：不拦会一直 dial 失败→触发节点组健康检查→频繁切节点
 DOMAIN-KEYWORD,netseer-ipaddr-assoc
+# IG 的 QUIC(UDP 443) 经 SS 的 UDP 中继易卡：拒掉让它回退 TCP
+AND,((DOMAIN-KEYWORD,instagram),(NETWORK,UDP))
