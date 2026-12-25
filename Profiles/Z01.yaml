@@ -1,0 +1,25 @@
+service-defaults:
+  interval: 300
+  timeout: 6500
+  lazy: true
+service-probes:
+  "❗ YouTube": {url: "https://www.youtube.com/generate_204", expected-status: "204"}
+  "📺 Netflix": {url: "https://www.netflix.com/", expected-status: "405"}
+  "🤖 AI 平台": {url: "https://chatgpt.com/", expected-status: "200"}
+  "Lifestyle": {url: "https://open.spotify.com/", expected-status: "200"}
+  "live show": {url: "https://www.myfreecams.com/", expected-status: "200"}
+  "⛩ 日韩媒体": {url: "https://tv.dmm.com/vod/", expected-status: "200"}
+  "🍏 苹果服务": {url: "https://www.icloud.com/", expected-status: "200"}
+  "💠 微软服务": {url: "https://login.microsoftonline.com/common/v2.0/.well-known/openid-configuration", expected-status: "200"}
+  "🌐 谷歌服务": {url: "https://www.google.com/generate_204", expected-status: "204"}
+  "🇨🇳 国内网站": {url: "https://www.trip.com/hotels/", expected-status: "200"}
+
+airport-probe:
+  url: "https://cp.cloudflare.com/generate_204"
+  interval: 300
+  tolerance: 50
+  lazy: true
+airports:
+  "✈️ Nexitally": "Nexitally"
+  "✈️ Flower": "Flower"
+  "✈️ 付宁 Kuromis": "Kuromis"
